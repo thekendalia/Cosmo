@@ -4,7 +4,7 @@
 
 **Launched January 2026, with $140K+ processed for 400+ users.** Live at [visitcosmo.com](https://visitcosmo.com).
 
-> The production code is private because Cosmo is a live business handling payments. This repo explains how it works. I'm happy to walk through the real code on a screen share.
+> The production code is private because Cosmo is a live business handling payments. This repo explains how it works.
 
 <img width="1600" height="891" alt="Cosmo home page" src="https://github.com/user-attachments/assets/0aed50af-a7d7-44fd-a78c-0cb49606e330" />
 
